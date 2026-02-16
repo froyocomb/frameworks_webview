@@ -88,3 +88,6 @@
 -keep class com.android.org.chromium.ui.ColorPickerMoreButton {
   <init>(...);
 }
+
+# Shut up, Chrome!
+-dontwarn **
